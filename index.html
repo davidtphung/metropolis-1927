@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+    <meta name="theme-color" content="#10100f" />
+    <meta
+      name="description"
+      content="Explore eight interactive 3D worlds inspired by Fritz Lang’s Metropolis (1927). Walk the city, discover its machinery and follow a cinematic camera with an original score."
+    />
+    <link rel="icon" href="./emblem.svg" />
+    <title>Metropolis · 1927 — Upper City</title>
+    <link rel="stylesheet" href="./src/style.css" />
+  </head>
+  <body>
+    <main>
+      <canvas
+        id="view"
+        tabindex="0"
+        aria-label="3D scene. Drag to look around, use the wheel to zoom, or press W to walk."
+      ></canvas>
+      <div class="shade"></div>
+      <div id="spots"></div>
+      <header>
+        <button class="brand" id="home" aria-label="Metropolis — reset camera">
+          <img src="./emblem.svg" alt="" />
+          <span>Metropolis<small>1927</small></span>
+        </button>
+        <nav aria-label="Exhibition controls">
+          <button id="chapters" aria-label="Scenes"><i data-lucide="layout-grid"></i> Scenes</button>
+          <div class="rule"></div>
+          <button id="sound" aria-label="Sound" aria-pressed="false" title="Play original score">
+            <i data-lucide="volume-x"></i>
+          </button>
+          <button
+            id="settings"
+            aria-label="Settings and model inspector"
+            title="Settings and model inspector"
+          >
+            <i data-lucide="sliders-horizontal"></i>
+          </button>
+          <button id="full" aria-label="Fullscreen" title="Fullscreen"><i data-lucide="maximize"></i></button>
+        </nav>
+      </header>
+      <section id="title" aria-live="polite">
+        <div class="kicker"><b></b> Scene <span id="number">01</span> <em>/</em> 08</div>
+        <h1>Upper City</h1>
+        <p id="sub">The New Tower of Babel</p>
+      </section>
+      <button id="map" aria-label="Open minimap" title="Map and landmarks">
+        <canvas width="360" height="360"></canvas>
+      </button>
+      <footer>
+        <nav id="timeline" aria-label="Scene timeline">
+          <button id="prev" aria-label="Previous scene"><i data-lucide="chevron-left"></i></button>
+          <div id="track"></div>
+          <button id="next" aria-label="Next scene"><i data-lucide="chevron-right"></i></button>
+        </nav>
+        <nav id="modes" aria-label="Camera">
+          <button data-mode="orbit" aria-pressed="true"><i data-lucide="orbit"></i>Orbit</button>
+          <button data-mode="walk" aria-pressed="false"><i data-lucide="footprints"></i>Walk</button>
+          <button data-mode="cinematic" aria-pressed="false">
+            <i data-lucide="clapperboard"></i>Cinematic
+          </button>
+          <span class="rule"></span>
+          <button id="help" aria-label="Controls" title="Controls"><i data-lucide="circle-help"></i></button>
+        </nav>
+      </footer>
+      <div id="stick" aria-hidden="true"><span></span></div>
+      <button id="restore" aria-label="Show controls"><i data-lucide="scan-eye"></i></button>
+      <div id="iris"></div>
+      <div id="intertitle">
+        <div>
+          <p></p>
+          <h2></h2>
+          <span></span>
+        </div>
+      </div>
+      <dialog id="panel" aria-labelledby="heading">
+        <button id="close" aria-label="Close"><i data-lucide="x"></i></button>
+        <div class="kicker"><b></b> Metropolis &nbsp;·&nbsp; 1927</div>
+        <h2 id="heading"></h2>
+        <div id="content"></div>
+      </dialog>
+    </main>
+    <div id="loading" role="status">
+      <img src="./emblem.svg" width="74" alt="" />
+      <strong>Metropolis</strong>
+      <p>Threading the projector</p>
+      <noscript>Please enable JavaScript to explore the city.</noscript>
+    </div>
+    <script type="module" src="./src/main.js"></script>
+  </body>
+</html>

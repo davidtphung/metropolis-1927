@@ -1,0 +1,33 @@
+{
+  "name": "metropolis-1927",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "art": "node tools/sky.mjs",
+    "assets": "npm run art && node tools/assets.mjs",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "node tools/journey.mjs",
+    "deploy": "npm run build && gh-pages -d dist --nojekyll"
+  },
+  "dependencies": {
+    "@fontsource/cinzel": "^5.2.0",
+    "@fontsource/cormorant-garamond": "^5.2.0",
+    "lucide": "^0.577.0",
+    "three": "0.184.0"
+  },
+  "devDependencies": {
+    "@gltf-transform/core": "^4.3.0",
+    "@gltf-transform/extensions": "^4.3.0",
+    "@gltf-transform/functions": "^4.3.0",
+    "draco3dgltf": "^1.5.7",
+    "gh-pages": "^6.3.0",
+    "ktx2-encoder": "^0.6.0",
+    "playwright": "^1.58.0",
+    "prettier": "^3.7.0",
+    "sharp": "^0.34.5",
+    "vite": "^7.3.0"
+  }
+}
