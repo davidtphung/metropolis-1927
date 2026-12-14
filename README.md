@@ -1,6 +1,6 @@
 # Metropolis · 1927
 
-[Explore the city](https://davidtphung.github.io/metropolis-1927/) · [Start at the Machine Hall](https://davidtphung.github.io/metropolis-1927/#3) · [Visit the dancer](https://davidtphung.github.io/metropolis-1927/#7)
+[Explore the city](https://sere.davidtphung.com/metropolis-1927/) · [Start at the Machine Hall](https://sere.davidtphung.com/metropolis-1927/#3) · [Visit the dancer](https://sere.davidtphung.com/metropolis-1927/#7)
 
 An independent, real-time interpretation of Fritz Lang's *Metropolis* (1927). Eight walkable tableaux, procedural architecture, original character designs and a synthesized chamber score. No footage, actor likenesses, gallery images, original recordings or ripped models are bundled. The scene picker uses stills rendered from the 3D environments.
 
